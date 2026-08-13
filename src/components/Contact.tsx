@@ -6,7 +6,7 @@ import useInView from '../hooks/useInView';
 
 export default function Contact() {
   const { ref, inView } = useInView();
-  const [formState, setFormState] = useState({
+  const [formState, setFormState] = useState({ 
     name: '',
     email: '',
     message: '',
