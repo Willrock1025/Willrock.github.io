@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, MapPin, Send } from 'lucide-react';
+import { Mail, MapPin, Send, Phone } from 'lucide-react';
 import GithubIcon from './GithubIcon';
 import { LinkedinIcon, TwitterIcon } from './SocialIcons';
 import useInView from '../hooks/useInView';
@@ -42,18 +42,34 @@ export default function Contact() {
               <h3 className="text-lg font-bold text-dark-50 mb-6">Contact Info</h3>
 
               <div className="space-y-4">
-                <a href="mailto:william.ackahyensu@example.com" className="flex items-center gap-4 group">
+                <a href="mailto:william.ackahyensu@icloud.com.com" className="flex items-center gap-4 group">
                   <div className="p-3 bg-accent-green/10 rounded-xl border border-accent-green/20">
                     <Mail className="w-5 h-5 text-accent-green" />
                   </div>
                   <div>
                     <p className="text-xs text-dark-500 mb-0.5">Email</p>
                     <p className="text-sm text-dark-200 group-hover:text-accent-green transition-colors">
-                      william.ay@example.com
+                      william.ackahyensu@icloud.com
                     </p>
+                    </p> 
+                  </div>
                   </div>
                 </a>
+                 <div className="flex items-center gap-4">
+  <div className="p-3 bg-accent-green/10 rounded-xl border border-accent-green/20">
+    <Phone className="w-5 h-5 text-accent-green" />
+  </div>
 
+  <div>
+    <p className="text-xs text-dark-500 mb-0.5">Phone</p>
+    <a
+      href="tel:YOUR_PHONE_NUMBER"
+      className="text-sm text-dark-200 hover:text-accent-green transition-colors"
+    >
+    0208259913
+    </a>
+  </div>
+</div>
                 <div className="flex items-center gap-4">
                   <div className="p-3 bg-accent-blue/10 rounded-xl border border-accent-blue/20">
                     <MapPin className="w-5 h-5 text-accent-blue" />
