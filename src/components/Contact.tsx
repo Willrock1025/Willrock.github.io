@@ -50,7 +50,6 @@ export default function Contact() {
                     <p className="text-xs text-dark-500 mb-0.5">Email</p>
                     <p className="text-sm text-dark-200 group-hover:text-accent-green transition-colors">
                       william.ackahyensu@icloud.com
-                    </p>
                     </p> 
                   </div>
                   </div>
